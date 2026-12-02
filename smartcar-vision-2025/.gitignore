@@ -1,0 +1,26 @@
+# 编译产物
+*.o
+*.d
+*.crf
+*.dep
+*.axf
+*.hex
+*.bin
+*.lst
+*.map
+*.lnp
+*.htm
+*.iex
+*.bak
+*.__i
+Output/
+Listing/
+OBJ/
+.vscode/
+DebugConfig/
+RTE/
+*.uvguix.*
+# 归档包
+*.zip
+*.rar
+*.7z

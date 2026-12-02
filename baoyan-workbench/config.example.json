@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "note": "由首次配置向导生成。路径为本机路径，可直接在网页「用户与设置」里修改。",
+  "paths": {
+    "personalRoot": "",
+    "appRoot": "",
+    "outreachRoot": "",
+    "deadlineXlsx": ""
+  },
+  "activeUserId": "user",
+  "users": {
+    "user": {
+      "id": "user",
+      "name": "用户",
+      "appRoot": "",
+      "searchRoots": [],
+      "sender": "",
+      "senders": [],
+      "resume": "",
+      "goal": "2027 推免",
+      "targets": {
+        "schools": [],
+        "keyOnly": false,
+        "mailOnly": false,
+        "onlyOpen": false,
+        "degree": "",
+        "direction": ""
+      }
+    }
+  }
+}
