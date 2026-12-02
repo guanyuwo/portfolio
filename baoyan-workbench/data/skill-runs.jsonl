@@ -1,0 +1,4 @@
+{"at": "2026-12-02 15:40:12", "skill": "faculty-match", "user": "demo-user", "status": "done", "cmd": "", "note": "江州大学 4 学院共 14 人，邮箱 14/14，重点 4 人"}
+{"at": "2026-12-02 14:05:33", "skill": "faculty-outreach-mailer", "user": "demo-user", "status": "done", "cmd": "", "note": "批次 demo-batch-01：8 封清单，8 封已发出"}
+{"at": "2026-12-02 09:12:47", "skill": "pre-recommendation-deadline-tracker", "user": "demo-user", "status": "done", "cmd": "", "note": "3 所学校 57 条记录，未截止 23 条"}
+{"at": "2026-12-01 21:10:08", "skill": "graduate-application-autofill", "user": "demo-user", "status": "done", "cmd": "", "note": "江州大学 2 个申请，字段 28 项已填"}
